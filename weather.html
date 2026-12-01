@@ -27,7 +27,11 @@ button { padding: 10px 15px; margin: 5px; cursor: pointer; }
 <h1>Weather Forecast Application</h1>
 <h2>Select Location</h2>
 <button onclick="getGPSLocation()">Use My GPS</button>
+// Map Click
 
+map.on('click', e => {
+    getWeatherByCoordinates(e.latlng.lat, e.latlng.lng);
+});
 <button onclick="getWeather()">Manual Location</button>
 <p id="locationResult">Select a location to view weather information.</p>
 <hr>
